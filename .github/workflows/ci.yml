@@ -18,8 +18,8 @@ jobs:
   ci:
     name: Run CI Pipeline
     uses: SocketDev/socket-registry/.github/workflows/ci.yml@96c2a403934488b2b1d6127e44f65fd2c36c1150 # main
-    with:
-      fail-fast: false
+  
+   
       lint-script: 'pnpm run lint --all'
       node-versions: '["24.10.0"]'
       os-versions: '["ubuntu-latest", "macos-latest", "windows-latest"]'
